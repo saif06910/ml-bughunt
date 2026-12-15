@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+addopts = "--strict-markers --strict-config"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "unsure: the upstream source describes the APIs but does not promise equivalence",
+]

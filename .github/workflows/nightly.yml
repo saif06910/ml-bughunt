@@ -1,0 +1,120 @@
+name: Nightly CPU numerical comparisons
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: numerical-tests-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: ${{ matrix.suite }} / ${{ matrix.lane }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [pytorch, keras, transformers, jax, onnxruntime, chronos, timesfm, granite]
+        lane: [release, main]
+    env:
+      SUITE: ${{ matrix.suite }}
+      LANE: ${{ matrix.lane }}
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      OMP_NUM_THREADS: '1'
+      CUDA_VISIBLE_DEVICES: ''
+      JAX_PLATFORMS: cpu
+      TORCHINDUCTOR_COMPILE_THREADS: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ runner.os }}-${{ matrix.suite }}-${{ matrix.lane }}-${{ hashFiles('bughunt/install.py', 'pyproject.toml') }}
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        if: contains(fromJSON('["chronos","timesfm","granite"]'), matrix.suite)
+        with:
+          path: ~/.cache/huggingface/hub
+          key: checkpoints-${{ runner.os }}-${{ matrix.suite }}-${{ hashFiles('tests/test_chronos.py', 'tests/test_timesfm.py', 'tests/test_granite.py') }}
+      - name: Install CPU dependencies
+        id: install
+        timeout-minutes: 12
+        run: |
+          python -m venv .venv
+          timeout 680 .venv/bin/python -m bughunt.install "$SUITE" "$LANE"
+      - name: Run suite and save job report
+        if: always()
+        env:
+          SETUP: ${{ steps.install.outcome }}
+        run: |
+          python_bin=python
+          extra=(--setup-failed)
+          if [[ -x .venv/bin/python ]]; then
+            python_bin=.venv/bin/python
+          fi
+          if [[ "$SETUP" == success ]]; then
+            extra=()
+          fi
+          "$python_bin" -m bughunt.run "$SUITE" --lane "$LANE" \
+            --report "reports/raw/$SUITE-$LANE.json" --timeout 570 "${extra[@]}"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: data-${{ matrix.suite }}-${{ matrix.lane }}
+          path: reports/raw/*.json
+          if-no-files-found: error
+          retention-days: 7
+
+  reports:
+    needs: test
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    env:
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          pattern: data-*
+          path: reports/raw
+      - name: Read the most recent available report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p previous
+          while read -r run_id; do
+            if gh run download "$run_id" --name reports --dir previous >/dev/null 2>&1; then
+              break
+            fi
+          done < <(gh run list --workflow nightly.yml --status completed --limit 5 --json databaseId --jq '.[].databaseId')
+      - name: Group repeated disagreements
+        if: always()
+        run: python -m bughunt.merge --raw reports/raw --previous previous/latest.json
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: reports
+          path: reports/*.json
+          if-no-files-found: error
+          retention-days: 30

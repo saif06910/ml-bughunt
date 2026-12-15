@@ -1,0 +1,8 @@
+.venv/
+.venvs/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+reports/raw/
+local-models/
+*.pyc
