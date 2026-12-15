@@ -16,11 +16,11 @@ jobs:
   test:
     name: ${{ matrix.suite }} / ${{ matrix.lane }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 38
     strategy:
       fail-fast: false
       matrix:
-        suite: [pytorch, keras, transformers, jax, onnxruntime, chronos, timesfm, granite]
+        suite: [pytorch, keras, transformers, jax, onnxruntime, chronos, timesfm, granite, keras-deep-0, keras-deep-1, keras-deep-2, keras-deep-3]
         lane: [release, main]
     env:
       SUITE: ${{ matrix.suite }}
@@ -53,7 +53,7 @@ jobs:
         timeout-minutes: 12
         run: |
           python -m venv .venv
-          timeout 680 .venv/bin/python -m bughunt.install "$SUITE" "$LANE"
+          timeout 680 .venv/bin/python -m bughunt.install "${SUITE%%-deep-*}" "$LANE"
       - name: Run suite and save job report
         if: always()
         env:
@@ -68,7 +68,7 @@ jobs:
             extra=()
           fi
           "$python_bin" -m bughunt.run "$SUITE" --lane "$LANE" \
-            --report "reports/raw/$SUITE-$LANE.json" --timeout 570 "${extra[@]}"
+            --report "reports/raw/$SUITE-$LANE.json" --timeout 1350 "${extra[@]}"
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
@@ -83,14 +83,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
-      contents: read
+      contents: write
       actions: read
     env:
       GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -109,8 +107,24 @@ jobs:
             fi
           done < <(gh run list --workflow nightly.yml --status completed --limit 5 --json databaseId --jq '.[].databaseId')
       - name: Group repeated disagreements
+        id: merge
         if: always()
         run: python -m bughunt.merge --raw reports/raw --previous previous/latest.json
+      - name: Publish JSON to reports branch
+        if: always() && hashFiles('reports/latest.json') != ''
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          export GIT_INDEX_FILE="$RUNNER_TEMP/report-index"
+          parent=()
+          if [[ -n "$(git ls-remote --heads origin refs/heads/reports)" ]]; then
+            git fetch origin refs/heads/reports
+            git read-tree FETCH_HEAD
+            parent=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          git add -f -- reports/*.json
+          commit=$(git commit-tree "$(git write-tree)" "${parent[@]}" -m "Publish reports from run $GITHUB_RUN_ID")
+          git push origin "$commit:refs/heads/reports"
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:

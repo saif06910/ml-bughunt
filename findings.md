@@ -1,12 +1,12 @@
 # Findings
 
-## Confirmed · TimesFM adds forecast inputs to the caller’s list
+s’s list
 
 TimesFM 3.0.2 with its 2.5 200M PyTorch checkpoint reproduced the mismatch three times on CPU. With an internal batch size of three, a call with one input series returned one forecast and added two padding series to the caller's list. A second call on that list returned three forecasts. The pytest seed for the first observation was `121512`. The test remains marked `unsure` because the API reference describes the input and result shapes without explicitly promising that the input list is preserved. [TimesFM forecast implementation](https://github.com/google-research/timesfm/blob/master/src/timesfm/timesfm_2p5/timesfm_2p5_base.py) · [TimesFM API reference](https://github.com/google-research/timesfm/blob/master/timesfm-forecasting/references/api_reference.md)
 
 Each attempt used identical values and settings for a fresh one-item list. That control returned one forecast and matched the first forecast exactly on each attempt. The shape difference arises when the caller's list survives internal batch padding, independently of rounding or forecast randomness. The result is relevant to callers that reuse a list or pass it to other processing.
 
-I searched open and closed issues and pull requests for forecast input mutation, input-list padding, and appending to reach the internal batch size. No matching report or fix appeared in the search results. [TimesFM issues](https://github.com/google-research/timesfm/issues?q=is%3Aissue+forecast+input+padding) · [TimesFM pull requests](https://github.com/google-research/timesfm/pulls?q=is%3Apr+forecast+input+padding)
+The first Linux run reproduced this on the release at seed `1966826215`. The upstream master job passed. The fix merged on 13 November 2026 as [TimesFM PR #468](https://github.com/google-research/timesfm/pull/468).
 
 ```python
 import numpy as np
@@ -25,4 +25,8 @@ print(len(context), first.shape, second.shape, np.array_equal(first, control))
 
 ## First complete Linux run
 
-The results will be recorded here once the release and upstream matrix has run.
+[Run 49639639218](https://github.com/saif06910/ml-bughunt/actions/runs/49639639218) passed 14 of 16 library jobs. TimesFM release reproduced the duplicate above. ONNX Runtime main failed while installing the CPU development wheel, before pytest. This is a setup failure, rejected as a numerical bug. The report job still uploaded the JSON.
+
+## Confirmation process
+
+Retest the minimized reproducer three times on the latest upstream default branch and record its commit SHA. Read the current function and its path-specific git log. Search open issues and open and merged pull requests for the behavior, function and affected backend. Record the queries and results and try an independent control before marking a finding confirmed. Treat release-only failures that match a merged fix as duplicates. Use unsure when the contract or upstream reproduction is unresolved.

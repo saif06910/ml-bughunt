@@ -29,6 +29,8 @@ def reference(values, kind):
 
 def main():
     import keras
+    from bughunt.keras_cases import inventory
+    from bughunt.keras_probe import run
 
     model = keras.Sequential([
         keras.Input(shape=(4,), dtype="float32"),
@@ -40,7 +42,11 @@ def main():
     for line in sys.stdin:
         request = json.loads(line)
         kind = request["kind"]
-        if kind == "save":
+        if kind == "probe":
+            answer = run(keras, request["request"])
+        elif kind == "inventory":
+            answer = inventory(keras)
+        elif kind == "save":
             model.save(request["path"])
             answer = True
         elif kind == "load":

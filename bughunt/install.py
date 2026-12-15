@@ -35,15 +35,16 @@ RELEASE = {
 }
 
 
-def pip(*arguments, verbose, phase, environment=None):
+def pip(*arguments, verbose, phase, environment=None, optional=False):
     process = subprocess.run(
         [sys.executable, "-m", "pip", *arguments], check=False,
         stdout=None if verbose else subprocess.DEVNULL,
         stderr=None if verbose else subprocess.DEVNULL,
         env=environment,
     )
-    if process.returncode:
+    if process.returncode and not optional:
         raise SystemExit(f"Dependency installation failed during {phase}")
+    return process.returncode == 0
 
 
 def main():
@@ -68,7 +69,7 @@ def main():
     elif main_lane and suite == "jax":
         packages += ["scipy", "ml-dtypes", "opt-einsum"]
     elif main_lane and suite == "onnxruntime":
-        packages += ["onnx", "onnxscript", "packaging", "flatbuffers", "protobuf", "sympy"]
+        packages += ["onnx", "onnxscript", "packaging", "flatbuffers", "protobuf", "sympy", "coloredlogs"]
     else:
         packages += RELEASE.get(suite, [])
     with TemporaryDirectory(prefix="bughunt-deps-") as work:
@@ -86,8 +87,12 @@ def main():
             (JAX_NIGHTLY, ["jax", "jaxlib"]) if suite == "jax"
             else (ORT_NIGHTLY, ["onnxruntime"])
         )
-        pip("install", "--pre", "--only-binary=:all:", "--no-deps",
-            "--index-url", index, *nightly, verbose=args.verbose, phase="upstream wheels")
+        wheel_args = ("install", "--pre", "--only-binary=:all:", "--no-deps", "--index-url")
+        installed = pip(*wheel_args, index, *nightly, verbose=args.verbose,
+                        phase="upstream wheels", optional=suite == "onnxruntime")
+        if not installed:
+            mirror = index.replace("aiinfra.pkgs.visualstudio.com/", "pkgs.dev.azure.com/aiinfra/")
+            pip(*wheel_args, mirror, *nightly, verbose=args.verbose, phase="upstream wheels (Azure host)")
     if any(package.metadata["Name"].lower().startswith("nvidia-") for package in distributions()):
         raise SystemExit("GPU dependencies entered the CPU environment")
     pip("check", verbose=args.verbose, phase="dependency validation")

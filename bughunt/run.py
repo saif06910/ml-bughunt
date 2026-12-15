@@ -14,6 +14,10 @@ from pathlib import Path
 SUITES = ("pytorch", "keras", "transformers", "jax", "onnxruntime", "chronos", "timesfm", "granite")
 
 
+DEEP_SUITES = tuple(f"keras-deep-{i}" for i in range(4))
+SUITES += DEEP_SUITES
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("suite", choices=SUITES)
@@ -43,10 +47,15 @@ def main():
                 "TF_NUM_INTRAOP_THREADS": "1",
                 "TF_NUM_INTEROP_THREADS": "1",
             }
+            target = args.suite
+            if target in DEEP_SUITES:
+                env["BUGHUNT_KERAS_SHARDS"] = str(len(DEEP_SUITES))
+                env["BUGHUNT_KERAS_SHARD"] = str(DEEP_SUITES.index(target))
+                target = "keras_deep"
             command = [
                 sys.executable, "-m", "pytest", "-q", "-p", "hypothesis.extra.pytestplugin",
                 "-p", "bughunt.report_plugin", f"--hypothesis-seed={seed}",
-                f"tests/test_{args.suite}.py",
+                f"tests/test_{target}.py",
             ]
             try:
                 proc = subprocess.run(

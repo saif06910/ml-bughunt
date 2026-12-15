@@ -22,7 +22,7 @@ class Backend:
     def __init__(self, name, workspace):
         env = {
             **os.environ, "KERAS_BACKEND": name, "KERAS_HOME": str(workspace),
-            "CUDA_VISIBLE_DEVICES": "", "JAX_PLATFORMS": "cpu",
+            "CUDA_VISIBLE_DEVICES": "", "JAX_PLATFORMS": "cpu", "KERAS_X64_MODE": "explicit_x64",
             "OMP_NUM_THREADS": "1", "TF_NUM_INTRAOP_THREADS": "1",
             "TF_NUM_INTEROP_THREADS": "1",
         }
