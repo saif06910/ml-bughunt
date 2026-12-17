@@ -11,7 +11,7 @@ def run(keras, request):
         array = np.asarray(data, dtype=dtype).reshape(shape)
         if request["strided"] and array.ndim:
             array = np.repeat(array, 2, axis=-1)[..., ::2]
-        return keras.ops.convert_to_tensor(array)
+        return keras.ops.convert_to_tensor(array, dtype=dtype)
 
     args = [tensor(data, dtype, shape)
             for data, dtype, shape in zip(request["args"], request["dtypes"], request["shapes"], strict=True)]

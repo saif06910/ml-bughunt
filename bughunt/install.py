@@ -17,6 +17,7 @@ JAX_NIGHTLY = (
     "jax-public-nightly-artifacts-registry/simple/"
 )
 ORT_NIGHTLY = "https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ORT-Nightly/pypi/simple/"
+ORT_RETAINED_WHEEL = "https://aiinfra.pkgs.visualstudio.com/2692857e-05ef-43b4-ba9c-ccf1c22c437c/_packaging/7982ae20-ed19-4a35-a362-a96ac99897b7/pypi/download/onnxruntime/1.33.dev20261116006/onnxruntime-1.33.0.dev20261116006-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=ddf7d2e2fb6796cd5f8f6ce95fed550aba27c4d4781e445810f03062f78b39cb"
 GIT = {
     "keras": "keras @ git+https://github.com/keras-team/keras.git@master",
     "transformers": "transformers @ git+https://github.com/huggingface/transformers.git@main",
@@ -92,7 +93,13 @@ def main():
                         phase="upstream wheels", optional=suite == "onnxruntime")
         if not installed:
             mirror = index.replace("aiinfra.pkgs.visualstudio.com/", "pkgs.dev.azure.com/aiinfra/")
-            pip(*wheel_args, mirror, *nightly, verbose=args.verbose, phase="upstream wheels (Azure host)")
+            installed = pip(*wheel_args, mirror, *nightly, verbose=args.verbose,
+                            phase="upstream wheels (Azure host)", optional=True)
+            if not installed and sys.platform == "linux":
+                pip("install", "--no-deps", ORT_RETAINED_WHEEL, verbose=args.verbose,
+                    phase="retained upstream CPU wheel")
+            elif not installed:
+                raise SystemExit("No available ONNX Runtime nightly for this platform")
     if any(package.metadata["Name"].lower().startswith("nvidia-") for package in distributions()):
         raise SystemExit("GPU dependencies entered the CPU environment")
     pip("check", verbose=args.verbose, phase="dependency validation")

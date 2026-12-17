@@ -30,3 +30,9 @@ print(len(context), first.shape, second.shape, np.array_equal(first, control))
 ## Confirmation process
 
 Retest the minimized reproducer three times on the latest upstream default branch and record its commit SHA. Read the current function and its path-specific git log. Search open issues and open and merged pull requests for the behavior, function and affected backend. Record the queries and results and try an independent control before marking a finding confirmed. Treat release-only failures that match a merged fix as duplicates. Use unsure when the contract or upstream reproduction is unresolved.
+
+## Expanded Keras run
+
+[Run 49641986555](https://github.com/saif06910/ml-bughunt/actions/runs/49641986555) published the JSON to the reports branch. The expanded Keras results are unsure. They include shared dtype policy mismatches, backend errors, shape or value discrepancies, and unclassified test exceptions. The probe now passes its intended dtype explicitly to tensor construction, so these reports alone cannot establish a new upstream defect. No new Keras candidate has completed source review, duplicate searches, and three reproductions on master.
+
+The ONNX Runtime feed advertised newer nightly wheels whose download endpoints returned HTTP 410. A retained, checksum-pinned CPU development wheel was reachable. The installer tries the live nightly indexes first and uses that wheel if both indexes fail on Linux.
