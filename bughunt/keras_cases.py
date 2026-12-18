@@ -136,6 +136,9 @@ def recipe(name, layer, seed):
         constructor["units"] = 4
     if name == "Activation":
         constructor["activation"] = "tanh"
+    if name == "Normalization":
+        # Supply statistics through the public API so every backend builds the same state.
+        constructor.update(mean=0.25, variance=0.25)
     if name == "Rescaling":
         constructor["scale"] = 0.5
     if name == "Permute":
