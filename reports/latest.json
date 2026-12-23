@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "runs": [
     {
       "tests": {
@@ -86,7 +86,6 @@
         "einops": "0.8.2",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "tomlkit": "0.15.3",
         "tokenizers": "0.23.3",
         "markdown-it-py": "4.4.0",
@@ -94,14 +93,15 @@
         "safetensors": "0.8.0",
         "filelock": "4.6.1",
         "tzdata": "2026.6",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
         "kernels": "0.19.3",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "pandas": "3.1.2",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -141,7 +141,7 @@
       "status": "passed",
       "suite": "chronos",
       "lane": "main",
-      "seed": 3975506744
+      "seed": 28982226
     },
     {
       "tests": {
@@ -224,66 +224,66 @@
       "withheld_errors": 0,
       "versions": {
         "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
-        "einops": "0.8.2",
-        "MarkupSafe": "3.0.3",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "tomlkit": "0.15.3",
-        "tokenizers": "0.23.3",
-        "markdown-it-py": "4.4.0",
-        "accelerate": "1.16.0",
-        "safetensors": "0.8.0",
-        "filelock": "4.6.1",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+        "typer": "0.29.5",
+        "tqdm": "4.70.2",
+        "chronos-forecasting": "3.0.0",
+        "hypothesis": "6.177.3",
+        "anyio": "4.16.0",
+        "pydantic_core": "2.50.5",
+        "setuptools": "78.1.0",
+        "truststore": "0.10.5",
+        "sympy": "1.14.0",
         "tzdata": "2026.6",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "httpcore2": "2.18.1",
-        "kernels": "0.19.3",
-        "rich": "15.0.0",
+        "mdurl": "0.1.2",
         "fsspec": "2026.9.0",
+        "pydantic": "2.14.4",
         "pandas": "3.1.2",
         "typing_extensions": "4.16.0",
-        "hf-xet": "1.8.2",
-        "anyio": "4.16.0",
-        "packaging": "26.4",
-        "pluggy": "1.7.0",
-        "pydantic_core": "2.50.5",
-        "httpx2": "2.18.1",
-        "mpmath": "1.3.0",
-        "python-dateutil": "4.0.0",
-        "PyYAML": "6.0.5",
-        "iniconfig": "2.3.1",
-        "typing-inspection": "0.4.5",
-        "psutil": "7.2.2",
-        "setuptools": "78.1.0",
         "torch": "2.16.0+cpu",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "annotated-types": "0.8.0",
-        "tqdm": "4.70.2",
-        "huggingface_hub": "2.8.0",
-        "shellingham": "1.5.4",
-        "pydantic": "2.14.4",
-        "sympy": "1.14.0",
-        "typer": "0.29.5",
-        "click": "8.5.1",
-        "truststore": "0.10.5",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "Jinja2": "3.1.6",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "httpx2": "2.18.1",
+        "einops": "0.8.2",
+        "tokenizers": "0.23.3",
         "annotated-doc": "0.0.7",
-        "chronos-forecasting": "3.0.0",
-        "h11": "0.16.0",
-        "pytest": "9.2.0",
+        "httpcore2": "2.18.1",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
+        "huggingface_hub": "2.8.0",
+        "packaging": "26.4",
+        "Jinja2": "3.1.6",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "MarkupSafe": "3.0.3",
+        "click": "8.5.1",
+        "psutil": "7.2.2",
+        "tomlkit": "0.15.3",
+        "kernels": "0.19.3",
+        "accelerate": "1.16.0",
         "transformers": "5.27.1",
-        "regex": "2026.12.19"
+        "hf-xet": "1.8.2",
+        "typing-inspection": "0.4.5",
+        "annotated-types": "0.8.0",
+        "pytest": "9.2.0",
+        "h11": "0.16.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "shellingham": "1.5.4",
+        "safetensors": "0.8.0",
+        "markdown-it-py": "4.4.0",
+        "PyYAML": "6.0.5",
+        "regex": "2026.12.19",
+        "python-dateutil": "4.0.0"
       },
       "pytest_exit": 0,
       "status": "passed",
       "suite": "chronos",
       "lane": "release",
-      "seed": 3966970072
+      "seed": 767021679
     },
     {
       "tests": {
@@ -295,8 +295,8 @@
               "oracle": "Granite single",
               "dtype": "float32",
               "source": "https://github.com/ibm-granite/granite-tsfm/blob/main/tsfm_public/models/tinytimemixer/modeling_tinytimemixer.py",
-              "roundoff": 3.625582678523642e-07,
-              "tolerance": 1.450233071409457e-06,
+              "roundoff": 9.5367431640625e-07,
+              "tolerance": 3.814697265625e-06,
               "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
               "revision": "8c9c1d742ec5893d6419e3aa2ab21ed23e28df85"
             }
@@ -355,8 +355,8 @@
               "oracle": "Granite constant",
               "dtype": "float32",
               "source": "https://github.com/ibm-granite/granite-tsfm/blob/main/tsfm_public/models/tinytimemixer/modeling_tinytimemixer.py",
-              "roundoff": 3.625582678523642e-07,
-              "tolerance": 1.450233071409457e-06,
+              "roundoff": 9.5367431640625e-07,
+              "tolerance": 3.814697265625e-06,
               "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
               "revision": "8c9c1d742ec5893d6419e3aa2ab21ed23e28df85"
             }
@@ -366,79 +366,79 @@
       "withheld_errors": 0,
       "versions": {
         "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
-        "einops": "0.8.2",
-        "wrapt": "2.5.2",
-        "MarkupSafe": "3.0.3",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "tomlkit": "0.15.3",
-        "tokenizers": "0.23.3",
-        "markdown-it-py": "4.4.0",
-        "accelerate": "1.16.0",
-        "safetensors": "0.8.0",
-        "Deprecated": "3.0.1",
-        "datasets": "5.2.0",
-        "joblib": "1.6.0",
-        "filelock": "4.6.1",
-        "tzdata": "2026.6",
-        "cloudpickle": "3.1.3",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "httpcore2": "2.18.1",
-        "kernels": "0.19.3",
-        "threadpoolctl": "3.8.0",
-        "rich": "15.0.0",
-        "fsspec": "2026.9.0",
-        "pandas": "3.1.2",
-        "typing_extensions": "4.16.0",
-        "hf-xet": "1.8.2",
-        "anyio": "4.16.0",
-        "packaging": "26.4",
-        "pluggy": "1.7.0",
-        "pydantic_core": "2.50.5",
-        "httpx2": "2.18.1",
-        "mpmath": "1.3.0",
-        "python-dateutil": "4.0.0",
-        "PyYAML": "6.0.5",
-        "iniconfig": "2.3.1",
-        "scipy": "1.18.1",
-        "xxhash": "4.1.0",
-        "granite-tsfm": "0.3.13.dev22+g4033eaee2 (git 4033eaee2c5548016bdb7b19f4ab60e4e0971532)",
-        "typing-inspection": "0.4.5",
-        "urllib3": "2.8.1",
-        "psutil": "7.2.2",
-        "setuptools": "78.1.0",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "annotated-types": "0.8.0",
-        "tqdm": "4.70.2",
-        "huggingface_hub": "2.8.0",
-        "shellingham": "1.5.4",
-        "pydantic": "2.14.4",
-        "pyarrow": "27.0.0",
-        "sympy": "1.14.0",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
         "typer": "0.29.5",
-        "multiprocess": "0.70.19",
-        "click": "8.5.1",
-        "truststore": "0.10.5",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "torch": "2.11.0+cpu",
-        "Jinja2": "3.1.6",
-        "annotated-doc": "0.0.7",
+        "tqdm": "4.70.2",
+        "hypothesis": "6.177.3",
+        "anyio": "4.16.0",
         "dill": "0.4.1",
-        "h11": "0.16.0",
-        "pytest": "9.2.0",
+        "scikit-learn": "1.7.2",
+        "pydantic_core": "2.50.5",
+        "setuptools": "78.1.0",
+        "truststore": "0.10.5",
+        "sympy": "1.14.0",
+        "tzdata": "2026.6",
+        "mdurl": "0.1.2",
+        "fsspec": "2026.9.0",
+        "pydantic": "2.14.4",
+        "xxhash": "4.1.0",
+        "pandas": "3.1.2",
+        "wrapt": "2.5.2",
+        "typing_extensions": "4.16.0",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "httpx2": "2.18.1",
+        "einops": "0.8.2",
+        "tokenizers": "0.23.3",
+        "scipy": "1.18.1",
+        "datasets": "5.2.0",
+        "threadpoolctl": "3.8.0",
+        "annotated-doc": "0.0.7",
+        "pyarrow": "27.0.0",
+        "httpcore2": "2.18.1",
+        "Deprecated": "3.0.1",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
+        "joblib": "1.6.0",
+        "granite-tsfm": "0.3.13.dev22+g4033eaee2 (git 4033eaee2c5548016bdb7b19f4ab60e4e0971532)",
+        "huggingface_hub": "2.8.0",
+        "packaging": "26.4",
+        "Jinja2": "3.1.6",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "MarkupSafe": "3.0.3",
+        "click": "8.5.1",
+        "psutil": "7.2.2",
+        "tomlkit": "0.15.3",
+        "kernels": "0.19.3",
+        "accelerate": "1.16.0",
         "transformers": "5.27.1",
+        "hf-xet": "1.8.2",
+        "typing-inspection": "0.4.5",
+        "annotated-types": "0.8.0",
+        "pytest": "9.2.0",
+        "cloudpickle": "3.1.3",
+        "h11": "0.16.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "shellingham": "1.5.4",
+        "torch": "2.11.0+cpu",
+        "safetensors": "0.8.0",
+        "markdown-it-py": "4.4.0",
+        "PyYAML": "6.0.5",
+        "multiprocess": "0.70.19",
         "regex": "2026.12.19",
-        "scikit-learn": "1.7.2"
+        "python-dateutil": "4.0.0",
+        "urllib3": "2.8.1"
       },
       "pytest_exit": 0,
       "status": "passed",
       "suite": "granite",
       "lane": "main",
-      "seed": 2746638448
+      "seed": 2619251252
     },
     {
       "tests": {
@@ -450,8 +450,8 @@
               "oracle": "Granite single",
               "dtype": "float32",
               "source": "https://github.com/ibm-granite/granite-tsfm/blob/main/tsfm_public/models/tinytimemixer/modeling_tinytimemixer.py",
-              "roundoff": 3.625582678523642e-07,
-              "tolerance": 1.450233071409457e-06,
+              "roundoff": 5.960464477539062e-07,
+              "tolerance": 2.384185791015625e-06,
               "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
               "revision": "8c9c1d742ec5893d6419e3aa2ab21ed23e28df85"
             }
@@ -510,8 +510,8 @@
               "oracle": "Granite constant",
               "dtype": "float32",
               "source": "https://github.com/ibm-granite/granite-tsfm/blob/main/tsfm_public/models/tinytimemixer/modeling_tinytimemixer.py",
-              "roundoff": 3.625582678523642e-07,
-              "tolerance": 1.450233071409457e-06,
+              "roundoff": 5.960464477539062e-07,
+              "tolerance": 2.384185791015625e-06,
               "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
               "revision": "8c9c1d742ec5893d6419e3aa2ab21ed23e28df85"
             }
@@ -527,7 +527,6 @@
         "wrapt": "2.5.2",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "tomlkit": "0.15.3",
         "tokenizers": "0.23.3",
         "markdown-it-py": "4.4.0",
@@ -539,15 +538,16 @@
         "filelock": "4.6.1",
         "tzdata": "2026.6",
         "cloudpickle": "3.1.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
         "kernels": "0.19.3",
         "threadpoolctl": "3.8.0",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "pandas": "3.1.2",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -593,7 +593,74 @@
       "status": "passed",
       "suite": "granite",
       "lane": "release",
-      "seed": 1743564919
+      "seed": 1702170049
+    },
+    {
+      "tests": {
+        "tests/test_jax.py::test_jit": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "JAX eager/jit",
+              "dtype": "float32",
+              "source": "https://docs.jax.dev/en/latest/_autosummary/jax.jit.html",
+              "roundoff": 1.1263346446037833e-07,
+              "tolerance": 4.505338578415133e-07
+            }
+          ]
+        },
+        "tests/test_jax.py::test_vmap": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "JAX loop/vmap",
+              "dtype": "float32",
+              "source": "https://docs.jax.dev/en/latest/_autosummary/jax.vmap.html",
+              "roundoff": 1.1263346446037833e-07,
+              "tolerance": 4.505338578415133e-07
+            }
+          ]
+        },
+        "tests/test_jax.py::test_grad": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "JAX finite difference/grad",
+              "dtype": "float64",
+              "source": "https://docs.jax.dev/en/latest/automatic-differentiation.html",
+              "roundoff": 6.361035431262477e-11,
+              "tolerance": 3.125e-09
+            }
+          ]
+        }
+      },
+      "withheld_errors": 0,
+      "versions": {
+        "python": "3.12.16",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+        "numpy": "2.5.5",
+        "Pygments": "2.21.1",
+        "hypothesis": "6.177.3",
+        "packaging": "26.4",
+        "pluggy": "1.7.0",
+        "iniconfig": "2.3.1",
+        "scipy": "1.18.1",
+        "jax": "0.12.3.dev20261222",
+        "ml_dtypes": "0.7.0",
+        "opt_einsum": "3.4.0",
+        "pip": "25.0.1",
+        "sortedcontainers": "2.4.0",
+        "jaxlib": "0.12.3.dev20261222",
+        "pytest": "9.2.0"
+      },
+      "pytest_exit": 0,
+      "status": "passed",
+      "suite": "jax",
+      "lane": "main",
+      "seed": 1580424578
     },
     {
       "tests": {
@@ -641,12 +708,8 @@
       "versions": {
         "python": "3.12.16",
         "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
-        "jaxlib": "0.12.2.dev20261221",
-        "Pygments": "2.21.0",
-        "jax": "0.12.2.dev20261221",
-        "scipy": "1.18.1",
+        "hypothesis": "6.177.3",
         "opt_einsum": "3.4.0",
-        "hypothesis": "6.177.2",
         "ml_dtypes": "0.7.0",
         "pluggy": "1.7.0",
         "packaging": "26.4",
@@ -654,79 +717,16 @@
         "numpy": "2.5.5",
         "iniconfig": "2.3.1",
         "sortedcontainers": "2.4.0",
-        "pytest": "9.2.0"
-      },
-      "pytest_exit": 0,
-      "status": "passed",
-      "suite": "jax",
-      "lane": "main",
-      "seed": 157209484
-    },
-    {
-      "tests": {
-        "tests/test_jax.py::test_jit": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "JAX eager/jit",
-              "dtype": "float32",
-              "source": "https://docs.jax.dev/en/latest/_autosummary/jax.jit.html",
-              "roundoff": 1.1263346446037833e-07,
-              "tolerance": 4.505338578415133e-07
-            }
-          ]
-        },
-        "tests/test_jax.py::test_vmap": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "JAX loop/vmap",
-              "dtype": "float32",
-              "source": "https://docs.jax.dev/en/latest/_autosummary/jax.vmap.html",
-              "roundoff": 1.1263346446037833e-07,
-              "tolerance": 4.505338578415133e-07
-            }
-          ]
-        },
-        "tests/test_jax.py::test_grad": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "JAX finite difference/grad",
-              "dtype": "float64",
-              "source": "https://docs.jax.dev/en/latest/automatic-differentiation.html",
-              "roundoff": 6.361035431262477e-11,
-              "tolerance": 3.125e-09
-            }
-          ]
-        }
-      },
-      "withheld_errors": 0,
-      "versions": {
-        "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
-        "jax": "0.12.2",
-        "hypothesis": "6.177.2",
         "jaxlib": "0.12.2",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "packaging": "26.4",
-        "pluggy": "1.7.0",
-        "iniconfig": "2.3.1",
-        "ml_dtypes": "0.7.0",
-        "opt_einsum": "3.4.0",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "pytest": "9.2.0"
+        "pytest": "9.2.0",
+        "jax": "0.12.2",
+        "Pygments": "2.21.1"
       },
       "pytest_exit": 0,
       "status": "passed",
       "suite": "jax",
       "lane": "release",
-      "seed": 4100916329
+      "seed": 1851867342
     },
     {
       "tests": {
@@ -770,61 +770,61 @@
       "withheld_errors": 9,
       "versions": {
         "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
         "grpcio": "1.86.1",
-        "wrapt": "2.5.2",
-        "jax": "0.12.2",
-        "certifi": "2026.11.20",
-        "MarkupSafe": "3.0.3",
-        "google-pasta": "0.2.0",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "termcolor": "3.4.0",
-        "markdown-it-py": "4.4.0",
-        "optree": "0.20.0",
+        "h5py": "3.14.0",
+        "hypothesis": "6.177.3",
+        "gast": "0.7.0",
         "absl-py": "2.5.1",
-        "filelock": "4.6.1",
-        "jaxlib": "0.12.2",
         "six": "1.17.0",
-        "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "keras": "3.17.0.dev0 (git 8028a56e344097bcd3ffd7cd2076c07cce5f0524)",
-        "rich": "15.0.0",
-        "fsspec": "2026.9.0",
-        "typing_extensions": "4.16.0",
-        "packaging": "26.4",
-        "tensorflow_cpu": "2.22.1",
-        "pluggy": "1.7.0",
-        "mpmath": "1.3.0",
-        "iniconfig": "2.3.1",
-        "requests": "2.34.2",
-        "urllib3": "2.8.1",
-        "libclang": "18.1.1",
         "setuptools": "78.1.0",
         "protobuf": "7.37.1",
-        "torch": "2.16.0+cpu",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "ml_dtypes": "0.7.0",
-        "gast": "0.7.0",
-        "opt_einsum": "3.4.0",
-        "charset-normalizer": "3.5.3",
         "sympy": "1.14.0",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "h5py": "3.14.0",
-        "wheel": "0.48.0",
-        "flatbuffers": "26.12.11",
-        "Jinja2": "3.1.6",
+        "mdurl": "0.1.2",
+        "requests": "2.34.2",
+        "fsspec": "2026.9.0",
+        "wrapt": "2.5.2",
+        "typing_extensions": "4.16.0",
+        "google-pasta": "0.2.0",
+        "torch": "2.16.0+cpu",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "opt_einsum": "3.4.0",
+        "ml_dtypes": "0.7.0",
+        "charset-normalizer": "3.5.3",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
         "namex": "0.1.0",
-        "pytest": "9.2.0"
+        "packaging": "26.4",
+        "optree": "0.20.0",
+        "Jinja2": "3.1.6",
+        "tensorflow_cpu": "2.22.1",
+        "astunparse": "1.6.3",
+        "libclang": "18.1.1",
+        "termcolor": "3.4.0",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "jaxlib": "0.12.2",
+        "MarkupSafe": "3.0.3",
+        "pytest": "9.2.0",
+        "jax": "0.12.2",
+        "wheel": "0.48.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "flatbuffers": "26.12.11",
+        "certifi": "2026.11.20",
+        "markdown-it-py": "4.4.0",
+        "keras": "3.17.0.dev0 (git dc01a0a3028eaec3e9e14ed2f105831895de3681)",
+        "urllib3": "2.8.1"
       },
       "pytest_exit": 1,
       "status": "failed",
       "suite": "keras",
       "lane": "main",
-      "seed": 2073708814
+      "seed": 2692194411
     },
     {
       "tests": {
@@ -876,7 +876,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -885,11 +884,12 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -922,7 +922,237 @@
       "status": "failed",
       "suite": "keras",
       "lane": "release",
-      "seed": 3345358695
+      "seed": 3267291413
+    },
+    {
+      "tests": {
+        "tests/test_keras_deep.py::test_public_api[Activation-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[AveragePooling2D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[Conv1D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[Conv3D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[ELU-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[GlobalAveragePooling3D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[LayerNormalization-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[MaxPooling2D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[Multiply-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[ReLU-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[SeparableConv1D-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[UnitNormalization-True]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[amax-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[arctan-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[argsort-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[celu-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[cos-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[cumprod-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[divide_no_nan-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[exp-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[flip-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[fmin-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[hard_sigmoid-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[inner-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[kron-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[log-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[log_sigmoid-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[matmul-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[mean-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[mod-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[not_equal-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[power-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[relu-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[reshape-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[sigmoid-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[sinh-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[sort-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[squeeze-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[take-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[tensordot-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[tril-False]": {
+          "status": "failed",
+          "unsure": true
+        },
+        "tests/test_keras_deep.py::test_public_api[var-False]": {
+          "status": "failed",
+          "unsure": true
+        }
+      },
+      "withheld_errors": 42,
+      "versions": {
+        "python": "3.12.16",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+        "grpcio": "1.86.1",
+        "h5py": "3.14.0",
+        "hypothesis": "6.177.3",
+        "gast": "0.7.0",
+        "absl-py": "2.5.1",
+        "six": "1.17.0",
+        "setuptools": "78.1.0",
+        "protobuf": "7.37.1",
+        "sympy": "1.14.0",
+        "mdurl": "0.1.2",
+        "requests": "2.34.2",
+        "fsspec": "2026.9.0",
+        "wrapt": "2.5.2",
+        "typing_extensions": "4.16.0",
+        "google-pasta": "0.2.0",
+        "torch": "2.16.0+cpu",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "opt_einsum": "3.4.0",
+        "ml_dtypes": "0.7.0",
+        "charset-normalizer": "3.5.3",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
+        "namex": "0.1.0",
+        "packaging": "26.4",
+        "optree": "0.20.0",
+        "Jinja2": "3.1.6",
+        "tensorflow_cpu": "2.22.1",
+        "astunparse": "1.6.3",
+        "libclang": "18.1.1",
+        "termcolor": "3.4.0",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "jaxlib": "0.12.2",
+        "MarkupSafe": "3.0.3",
+        "pytest": "9.2.0",
+        "jax": "0.12.2",
+        "wheel": "0.48.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "flatbuffers": "26.12.11",
+        "certifi": "2026.11.20",
+        "markdown-it-py": "4.4.0",
+        "keras": "3.17.0.dev0 (git dc01a0a3028eaec3e9e14ed2f105831895de3681)",
+        "urllib3": "2.8.1"
+      },
+      "pytest_exit": 1,
+      "status": "failed",
+      "suite": "keras-deep-0",
+      "lane": "main",
+      "seed": 1972251920
     },
     {
       "tests": {
@@ -1106,7 +1336,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -1115,241 +1344,12 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "keras": "3.17.0.dev0 (git 8028a56e344097bcd3ffd7cd2076c07cce5f0524)",
-        "rich": "15.0.0",
-        "fsspec": "2026.9.0",
-        "typing_extensions": "4.16.0",
-        "packaging": "26.4",
-        "tensorflow_cpu": "2.22.1",
-        "pluggy": "1.7.0",
-        "mpmath": "1.3.0",
-        "iniconfig": "2.3.1",
-        "requests": "2.34.2",
-        "urllib3": "2.8.1",
-        "libclang": "18.1.1",
-        "setuptools": "78.1.0",
-        "protobuf": "7.37.1",
-        "torch": "2.16.0+cpu",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "ml_dtypes": "0.7.0",
-        "gast": "0.7.0",
-        "opt_einsum": "3.4.0",
-        "charset-normalizer": "3.5.3",
-        "sympy": "1.14.0",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "h5py": "3.14.0",
-        "wheel": "0.48.0",
-        "flatbuffers": "26.12.11",
-        "Jinja2": "3.1.6",
-        "namex": "0.1.0",
-        "pytest": "9.2.0"
-      },
-      "pytest_exit": 1,
-      "status": "failed",
-      "suite": "keras-deep-0",
-      "lane": "main",
-      "seed": 2677836244
-    },
-    {
-      "tests": {
-        "tests/test_keras_deep.py::test_public_api[Activation-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[AveragePooling2D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[Conv1D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[Conv3D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[ELU-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[GlobalAveragePooling3D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[LayerNormalization-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[MaxPooling2D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[Multiply-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[ReLU-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[SeparableConv1D-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[UnitNormalization-True]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[amax-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[arctan-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[argsort-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[celu-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[cos-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[cumprod-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[divide_no_nan-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[exp-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[flip-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[fmin-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[hard_sigmoid-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[inner-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[kron-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[log-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[log_sigmoid-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[matmul-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[mean-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[mod-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[not_equal-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[power-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[relu-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[reshape-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[sigmoid-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[sinh-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[sort-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[squeeze-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[take-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[tensordot-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[tril-False]": {
-          "status": "failed",
-          "unsure": true
-        },
-        "tests/test_keras_deep.py::test_public_api[var-False]": {
-          "status": "failed",
-          "unsure": true
-        }
-      },
-      "withheld_errors": 42,
-      "versions": {
-        "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
-        "grpcio": "1.86.1",
-        "wrapt": "2.5.2",
-        "jax": "0.12.2",
-        "certifi": "2026.11.20",
-        "MarkupSafe": "3.0.3",
-        "google-pasta": "0.2.0",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "termcolor": "3.4.0",
-        "markdown-it-py": "4.4.0",
-        "optree": "0.20.0",
-        "absl-py": "2.5.1",
-        "filelock": "4.6.1",
-        "jaxlib": "0.12.2",
-        "six": "1.17.0",
-        "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -1382,7 +1382,7 @@
       "status": "failed",
       "suite": "keras-deep-0",
       "lane": "release",
-      "seed": 3935777618
+      "seed": 1217115732
     },
     {
       "tests": {
@@ -1566,7 +1566,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -1575,12 +1574,13 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
-        "keras": "3.17.0.dev0 (git 8028a56e344097bcd3ffd7cd2076c07cce5f0524)",
+        "keras": "3.17.0.dev0 (git dc01a0a3028eaec3e9e14ed2f105831895de3681)",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -1612,7 +1612,7 @@
       "status": "failed",
       "suite": "keras-deep-1",
       "lane": "main",
-      "seed": 3629705399
+      "seed": 3034831700
     },
     {
       "tests": {
@@ -1788,61 +1788,61 @@
       "withheld_errors": 42,
       "versions": {
         "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
         "grpcio": "1.86.1",
-        "wrapt": "2.5.2",
-        "jax": "0.12.2",
-        "certifi": "2026.11.20",
-        "MarkupSafe": "3.0.3",
-        "google-pasta": "0.2.0",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "termcolor": "3.4.0",
-        "markdown-it-py": "4.4.0",
-        "optree": "0.20.0",
+        "h5py": "3.14.0",
+        "hypothesis": "6.177.3",
+        "gast": "0.7.0",
         "absl-py": "2.5.1",
-        "filelock": "4.6.1",
-        "jaxlib": "0.12.2",
+        "keras": "3.16.0",
         "six": "1.17.0",
-        "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "rich": "15.0.0",
-        "fsspec": "2026.9.0",
-        "typing_extensions": "4.16.0",
-        "packaging": "26.4",
-        "tensorflow_cpu": "2.22.1",
-        "pluggy": "1.7.0",
-        "mpmath": "1.3.0",
-        "iniconfig": "2.3.1",
-        "requests": "2.34.2",
-        "urllib3": "2.8.1",
-        "libclang": "18.1.1",
         "setuptools": "78.1.0",
         "protobuf": "7.37.1",
-        "torch": "2.16.0+cpu",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "ml_dtypes": "0.7.0",
-        "keras": "3.16.0",
-        "gast": "0.7.0",
-        "opt_einsum": "3.4.0",
-        "charset-normalizer": "3.5.3",
         "sympy": "1.14.0",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "h5py": "3.14.0",
-        "wheel": "0.48.0",
-        "flatbuffers": "26.12.11",
-        "Jinja2": "3.1.6",
+        "mdurl": "0.1.2",
+        "requests": "2.34.2",
+        "fsspec": "2026.9.0",
+        "wrapt": "2.5.2",
+        "typing_extensions": "4.16.0",
+        "google-pasta": "0.2.0",
+        "torch": "2.16.0+cpu",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "opt_einsum": "3.4.0",
+        "ml_dtypes": "0.7.0",
+        "charset-normalizer": "3.5.3",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
         "namex": "0.1.0",
-        "pytest": "9.2.0"
+        "packaging": "26.4",
+        "optree": "0.20.0",
+        "Jinja2": "3.1.6",
+        "tensorflow_cpu": "2.22.1",
+        "astunparse": "1.6.3",
+        "libclang": "18.1.1",
+        "termcolor": "3.4.0",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "jaxlib": "0.12.2",
+        "MarkupSafe": "3.0.3",
+        "pytest": "9.2.0",
+        "jax": "0.12.2",
+        "wheel": "0.48.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "flatbuffers": "26.12.11",
+        "certifi": "2026.11.20",
+        "markdown-it-py": "4.4.0",
+        "urllib3": "2.8.1"
       },
       "pytest_exit": 1,
       "status": "failed",
       "suite": "keras-deep-1",
       "lane": "release",
-      "seed": 253199332
+      "seed": 2761093741
     },
     {
       "tests": {
@@ -2022,7 +2022,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -2031,12 +2030,13 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
-        "keras": "3.17.0.dev0 (git 8028a56e344097bcd3ffd7cd2076c07cce5f0524)",
+        "keras": "3.17.0.dev0 (git dc01a0a3028eaec3e9e14ed2f105831895de3681)",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -2068,7 +2068,7 @@
       "status": "failed",
       "suite": "keras-deep-2",
       "lane": "main",
-      "seed": 3426594918
+      "seed": 1638063971
     },
     {
       "tests": {
@@ -2248,7 +2248,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -2257,11 +2256,12 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -2294,7 +2294,7 @@
       "status": "failed",
       "suite": "keras-deep-2",
       "lane": "release",
-      "seed": 1671857256
+      "seed": 436551022
     },
     {
       "tests": {
@@ -2474,7 +2474,6 @@
         "MarkupSafe": "3.0.3",
         "google-pasta": "0.2.0",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "termcolor": "3.4.0",
         "markdown-it-py": "4.4.0",
         "optree": "0.20.0",
@@ -2483,12 +2482,13 @@
         "jaxlib": "0.12.2",
         "six": "1.17.0",
         "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
-        "keras": "3.17.0.dev0 (git 8028a56e344097bcd3ffd7cd2076c07cce5f0524)",
+        "keras": "3.17.0.dev0 (git dc01a0a3028eaec3e9e14ed2f105831895de3681)",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "tensorflow_cpu": "2.22.1",
         "pluggy": "1.7.0",
@@ -2520,7 +2520,7 @@
       "status": "failed",
       "suite": "keras-deep-3",
       "lane": "main",
-      "seed": 689141426
+      "seed": 2842833498
     },
     {
       "tests": {
@@ -2692,61 +2692,61 @@
       "withheld_errors": 41,
       "versions": {
         "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
         "grpcio": "1.86.1",
-        "wrapt": "2.5.2",
-        "jax": "0.12.2",
-        "certifi": "2026.11.20",
-        "MarkupSafe": "3.0.3",
-        "google-pasta": "0.2.0",
-        "idna": "3.22",
-        "hypothesis": "6.177.2",
-        "termcolor": "3.4.0",
-        "markdown-it-py": "4.4.0",
-        "optree": "0.20.0",
+        "h5py": "3.14.0",
+        "hypothesis": "6.177.3",
+        "gast": "0.7.0",
         "absl-py": "2.5.1",
-        "filelock": "4.6.1",
-        "jaxlib": "0.12.2",
+        "keras": "3.16.0",
         "six": "1.17.0",
-        "astunparse": "1.6.3",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "rich": "15.0.0",
-        "fsspec": "2026.9.0",
-        "typing_extensions": "4.16.0",
-        "packaging": "26.4",
-        "tensorflow_cpu": "2.22.1",
-        "pluggy": "1.7.0",
-        "mpmath": "1.3.0",
-        "iniconfig": "2.3.1",
-        "requests": "2.34.2",
-        "urllib3": "2.8.1",
-        "libclang": "18.1.1",
         "setuptools": "78.1.0",
         "protobuf": "7.37.1",
-        "torch": "2.16.0+cpu",
-        "mdurl": "0.1.2",
-        "networkx": "3.7",
-        "ml_dtypes": "0.7.0",
-        "keras": "3.16.0",
-        "gast": "0.7.0",
-        "opt_einsum": "3.4.0",
-        "charset-normalizer": "3.5.3",
         "sympy": "1.14.0",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "h5py": "3.14.0",
-        "wheel": "0.48.0",
-        "flatbuffers": "26.12.11",
-        "Jinja2": "3.1.6",
+        "mdurl": "0.1.2",
+        "requests": "2.34.2",
+        "fsspec": "2026.9.0",
+        "wrapt": "2.5.2",
+        "typing_extensions": "4.16.0",
+        "google-pasta": "0.2.0",
+        "torch": "2.16.0+cpu",
+        "mpmath": "1.3.0",
+        "filelock": "4.6.1",
+        "opt_einsum": "3.4.0",
+        "ml_dtypes": "0.7.0",
+        "charset-normalizer": "3.5.3",
+        "pluggy": "1.7.0",
+        "rich": "15.0.0",
         "namex": "0.1.0",
-        "pytest": "9.2.0"
+        "packaging": "26.4",
+        "optree": "0.20.0",
+        "Jinja2": "3.1.6",
+        "tensorflow_cpu": "2.22.1",
+        "astunparse": "1.6.3",
+        "libclang": "18.1.1",
+        "termcolor": "3.4.0",
+        "idna": "3.22",
+        "pip": "25.0.1",
+        "numpy": "2.5.5",
+        "iniconfig": "2.3.1",
+        "sortedcontainers": "2.4.0",
+        "jaxlib": "0.12.2",
+        "MarkupSafe": "3.0.3",
+        "pytest": "9.2.0",
+        "jax": "0.12.2",
+        "wheel": "0.48.0",
+        "networkx": "3.7",
+        "Pygments": "2.21.1",
+        "flatbuffers": "26.12.11",
+        "certifi": "2026.11.20",
+        "markdown-it-py": "4.4.0",
+        "urllib3": "2.8.1"
       },
       "pytest_exit": 1,
       "status": "failed",
       "suite": "keras-deep-3",
       "lane": "release",
-      "seed": 498588274
+      "seed": 3246943771
     },
     {
       "tests": {
@@ -2782,13 +2782,13 @@
         "python": "3.12.16",
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
-        "hypothesis": "6.177.2",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
         "onnx-ir": "1.2.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "pluggy": "1.7.0",
         "mpmath": "1.3.0",
@@ -2814,7 +2814,7 @@
       "status": "passed",
       "suite": "onnxruntime",
       "lane": "main",
-      "seed": 2712319258
+      "seed": 2977185649
     },
     {
       "tests": {
@@ -2850,14 +2850,14 @@
         "python": "3.12.16",
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
-        "hypothesis": "6.177.2",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "onnxruntime": "1.32.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
         "onnx-ir": "1.2.0",
+        "hypothesis": "6.177.3",
         "packaging": "26.4",
         "pluggy": "1.7.0",
         "mpmath": "1.3.0",
@@ -2880,332 +2880,7 @@
       "status": "passed",
       "suite": "onnxruntime",
       "lane": "release",
-      "seed": 2505520550
-    },
-    {
-      "tests": {
-        "tests/test_pytorch.py::test_compile": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "eager/compile",
-              "dtype": "torch.bfloat16",
-              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
-              "roundoff": 0.005942112325091048,
-              "tolerance": 0.023768449300364192,
-              "backend": "inductor"
-            },
-            {
-              "oracle": "eager/compile",
-              "dtype": "torch.float32",
-              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
-              "roundoff": 1.0490417423625331e-07,
-              "tolerance": 4.1961669694501325e-07,
-              "backend": "inductor"
-            },
-            {
-              "oracle": "eager/compile",
-              "dtype": "torch.float64",
-              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
-              "roundoff": 0.0,
-              "tolerance": 2.220446049250313e-16,
-              "backend": "inductor"
-            },
-            {
-              "oracle": "eager/compile",
-              "dtype": "torch.int64",
-              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0,
-              "backend": "inductor"
-            }
-          ]
-        },
-        "tests/test_pytorch.py::test_vmap": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.bfloat16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.complex64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.float16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.float32",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.float64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.int64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "loop/vmap",
-              "dtype": "torch.int8",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            }
-          ]
-        },
-        "tests/test_pytorch.py::test_add_variants[out]": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "add/out",
-              "dtype": "torch.bfloat16",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/out",
-              "dtype": "torch.bool",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/out",
-              "dtype": "torch.float32",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/out",
-              "dtype": "torch.float64",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/out",
-              "dtype": "torch.int64",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/out",
-              "dtype": "torch.int8",
-              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            }
-          ]
-        },
-        "tests/test_pytorch.py::test_add_variants[inplace]": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.bfloat16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.bool",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.complex64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.float16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.float32",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.float64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.int64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "add/inplace",
-              "dtype": "torch.int8",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            }
-          ]
-        },
-        "tests/test_pytorch.py::test_contiguous": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.bfloat16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.bool",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.complex64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.float16",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.float32",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.float64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.int64",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            },
-            {
-              "oracle": "strided/contiguous",
-              "dtype": "torch.int8",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
-              "roundoff": 0.0,
-              "tolerance": 0.0
-            }
-          ]
-        },
-        "tests/test_pytorch.py::test_gradcheck": {
-          "status": "passed",
-          "unsure": false,
-          "calibration": [
-            {
-              "oracle": "autograd/gradcheck",
-              "dtype": "bool",
-              "source": "https://docs.pytorch.org/docs/stable/generated/torch.autograd.gradcheck.gradcheck.html",
-              "roundoff": 1.0612294398930373e-10,
-              "tolerance": 3.125e-09
-            }
-          ]
-        }
-      },
-      "withheld_errors": 0,
-      "versions": {
-        "python": "3.12.16",
-        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
-        "hypothesis": "6.177.2",
-        "MarkupSafe": "3.0.2",
-        "Pygments": "2.21.0",
-        "numpy": "2.5.5",
-        "sympy": "1.15.0rc3",
-        "mpmath": "1.4.1",
-        "fsspec": "2026.9.0",
-        "typing_extensions": "4.12.2",
-        "torch": "2.17.0.dev20261221+cpu",
-        "packaging": "24.2",
-        "pluggy": "1.7.0",
-        "filelock": "4.4.1",
-        "iniconfig": "2.3.1",
-        "setuptools": "78.1.0",
-        "networkx": "3.7",
-        "pip": "25.0.1",
-        "sortedcontainers": "2.4.0",
-        "Jinja2": "3.1.6",
-        "pytest": "9.2.0",
-        "wheel": "0.45.1",
-        "jaraco.functools": "4.0.1",
-        "jaraco.collections": "5.1.0",
-        "inflect": "7.3.1",
-        "platformdirs": "4.2.2",
-        "tomli": "2.0.1",
-        "importlib_metadata": "8.0.0",
-        "zipp": "3.19.2",
-        "autocommand": "2.2.2",
-        "jaraco.text": "3.12.1",
-        "jaraco.context": "5.3.0",
-        "more-itertools": "10.3.0",
-        "backports.tarfile": "1.2.0",
-        "typeguard": "4.3.0"
-      },
-      "pytest_exit": 0,
-      "status": "passed",
-      "suite": "pytorch",
-      "lane": "main",
-      "seed": 1863208070
+      "seed": 926981421
     },
     {
       "tests": {
@@ -3492,25 +3167,25 @@
       "versions": {
         "python": "3.12.16",
         "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+        "hypothesis": "6.177.3",
+        "mpmath": "1.4.1",
         "setuptools": "78.1.0",
-        "sympy": "1.14.0",
-        "Pygments": "2.21.0",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.12.2",
-        "torch": "2.16.0+cpu",
-        "mpmath": "1.3.0",
-        "filelock": "4.6.1",
-        "hypothesis": "6.177.2",
         "pluggy": "1.7.0",
+        "torch": "2.17.0.dev20261222+cpu",
+        "MarkupSafe": "3.0.2",
         "packaging": "24.2",
         "Jinja2": "3.1.6",
+        "sympy": "1.15.0rc3",
         "pip": "25.0.1",
         "numpy": "2.5.5",
         "iniconfig": "2.3.1",
         "sortedcontainers": "2.4.0",
-        "MarkupSafe": "3.0.3",
         "pytest": "9.2.0",
+        "filelock": "4.4.1",
         "networkx": "3.7",
+        "Pygments": "2.21.1",
         "jaraco.text": "3.12.1",
         "zipp": "3.19.2",
         "jaraco.collections": "5.1.0",
@@ -3529,8 +3204,333 @@
       "pytest_exit": 0,
       "status": "passed",
       "suite": "pytorch",
+      "lane": "main",
+      "seed": 3037250928
+    },
+    {
+      "tests": {
+        "tests/test_pytorch.py::test_compile": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "eager/compile",
+              "dtype": "torch.bfloat16",
+              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
+              "roundoff": 0.005942112325091048,
+              "tolerance": 0.023768449300364192,
+              "backend": "inductor"
+            },
+            {
+              "oracle": "eager/compile",
+              "dtype": "torch.float32",
+              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
+              "roundoff": 1.0490417423625331e-07,
+              "tolerance": 4.1961669694501325e-07,
+              "backend": "inductor"
+            },
+            {
+              "oracle": "eager/compile",
+              "dtype": "torch.float64",
+              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
+              "roundoff": 0.0,
+              "tolerance": 2.220446049250313e-16,
+              "backend": "inductor"
+            },
+            {
+              "oracle": "eager/compile",
+              "dtype": "torch.int64",
+              "source": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0,
+              "backend": "inductor"
+            }
+          ]
+        },
+        "tests/test_pytorch.py::test_vmap": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.bfloat16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.complex64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.float16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.float32",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.float64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.int64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "loop/vmap",
+              "dtype": "torch.int8",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.vmap.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            }
+          ]
+        },
+        "tests/test_pytorch.py::test_add_variants[out]": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "add/out",
+              "dtype": "torch.bfloat16",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/out",
+              "dtype": "torch.bool",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/out",
+              "dtype": "torch.float32",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/out",
+              "dtype": "torch.float64",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/out",
+              "dtype": "torch.int64",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/out",
+              "dtype": "torch.int8",
+              "source": "https://docs.pytorch.org/docs/stable/notes/out.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            }
+          ]
+        },
+        "tests/test_pytorch.py::test_add_variants[inplace]": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.bfloat16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.bool",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.complex64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.float16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.float32",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.float64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.int64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "add/inplace",
+              "dtype": "torch.int8",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.add_.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            }
+          ]
+        },
+        "tests/test_pytorch.py::test_contiguous": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.bfloat16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.bool",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.complex64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.float16",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.float32",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.float64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.int64",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            },
+            {
+              "oracle": "strided/contiguous",
+              "dtype": "torch.int8",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.contiguous.html",
+              "roundoff": 0.0,
+              "tolerance": 0.0
+            }
+          ]
+        },
+        "tests/test_pytorch.py::test_gradcheck": {
+          "status": "passed",
+          "unsure": false,
+          "calibration": [
+            {
+              "oracle": "autograd/gradcheck",
+              "dtype": "bool",
+              "source": "https://docs.pytorch.org/docs/stable/generated/torch.autograd.gradcheck.gradcheck.html",
+              "roundoff": 1.0612294398930373e-10,
+              "tolerance": 3.125e-09
+            }
+          ]
+        }
+      },
+      "withheld_errors": 0,
+      "versions": {
+        "python": "3.12.16",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+        "MarkupSafe": "3.0.3",
+        "filelock": "4.6.1",
+        "numpy": "2.5.5",
+        "Pygments": "2.21.1",
+        "fsspec": "2026.9.0",
+        "typing_extensions": "4.12.2",
+        "hypothesis": "6.177.3",
+        "packaging": "24.2",
+        "pluggy": "1.7.0",
+        "mpmath": "1.3.0",
+        "iniconfig": "2.3.1",
+        "setuptools": "78.1.0",
+        "torch": "2.16.0+cpu",
+        "networkx": "3.7",
+        "sympy": "1.14.0",
+        "pip": "25.0.1",
+        "sortedcontainers": "2.4.0",
+        "Jinja2": "3.1.6",
+        "pytest": "9.2.0",
+        "wheel": "0.45.1",
+        "jaraco.functools": "4.0.1",
+        "jaraco.collections": "5.1.0",
+        "inflect": "7.3.1",
+        "platformdirs": "4.2.2",
+        "tomli": "2.0.1",
+        "importlib_metadata": "8.0.0",
+        "zipp": "3.19.2",
+        "autocommand": "2.2.2",
+        "jaraco.text": "3.12.1",
+        "jaraco.context": "5.3.0",
+        "more-itertools": "10.3.0",
+        "backports.tarfile": "1.2.0",
+        "typeguard": "4.3.0"
+      },
+      "pytest_exit": 0,
+      "status": "passed",
+      "suite": "pytorch",
       "lane": "release",
-      "seed": 1146350595
+      "seed": 1987793294
     },
     {
       "tests": {
@@ -3631,14 +3631,14 @@
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "safetensors": "0.8.0",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -3666,7 +3666,7 @@
       "status": "passed",
       "suite": "timesfm",
       "lane": "main",
-      "seed": 27035765
+      "seed": 767715236
     },
     {
       "tests": {
@@ -3767,14 +3767,14 @@
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "safetensors": "0.8.0",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -3802,7 +3802,7 @@
       "status": "failed",
       "suite": "timesfm",
       "lane": "release",
-      "seed": 2855986767
+      "seed": 1366635837
     },
     {
       "tests": {
@@ -3827,7 +3827,7 @@
               "oracle": "GPT-2 cache off/on",
               "dtype": "float32",
               "source": "https://huggingface.co/docs/transformers/en/cache_explanation",
-              "roundoff": 3.686831703819671e-08,
+              "roundoff": 4.6333781617002856e-08,
               "tolerance": 5e-07
             }
           ]
@@ -3870,20 +3870,20 @@
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "tomlkit": "0.15.3",
         "tokenizers": "0.23.3",
         "markdown-it-py": "4.4.0",
         "safetensors": "0.8.0",
-        "transformers": "5.28.0.dev0 (git 0012fdd57534259b2415c32ae0b7430bdf6bc4ea)",
+        "transformers": "5.28.0.dev0 (git fe275240f1d891e3411c1d688cfeb14dab5f3a6e)",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
         "kernels": "0.19.3",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -3919,7 +3919,7 @@
       "status": "passed",
       "suite": "transformers",
       "lane": "main",
-      "seed": 3990797415
+      "seed": 2712455986
     },
     {
       "tests": {
@@ -3987,19 +3987,19 @@
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "MarkupSafe": "3.0.3",
         "idna": "3.22",
-        "hypothesis": "6.177.2",
         "tomlkit": "0.15.3",
         "tokenizers": "0.23.3",
         "markdown-it-py": "4.4.0",
         "safetensors": "0.8.0",
         "filelock": "4.6.1",
-        "Pygments": "2.21.0",
         "numpy": "2.5.5",
         "httpcore2": "2.18.1",
         "kernels": "0.19.3",
         "rich": "15.0.0",
+        "Pygments": "2.21.1",
         "fsspec": "2026.9.0",
         "typing_extensions": "4.16.0",
+        "hypothesis": "6.177.3",
         "hf-xet": "1.8.2",
         "anyio": "4.16.0",
         "packaging": "26.4",
@@ -4036,7 +4036,7 @@
       "status": "passed",
       "suite": "transformers",
       "lane": "release",
-      "seed": 3725255605
+      "seed": 1802652488
     }
   ],
   "groups": [
@@ -25618,13 +25618,13 @@
     },
     {
       "key": "tests/test_timesfm.py::test_reused_input_list::TimesFM fresh/reused input list",
-      "occurrences": 10,
+      "occurrences": 11,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "latest": {
         "release": {
           "test": "tests/test_timesfm.py::test_reused_input_list",
-          "seed": 2855986767,
+          "seed": 1366635837,
           "traceback": [
             "tests/test_timesfm.py:81 in test_reused_input_list",
             "tests/test_timesfm.py:88 in test_reused_input_list",
@@ -25644,7 +25644,7 @@
             [
               1.4523591995239258,
               1.523888111114502,
-              1.4870965480804443,
+              1.4870970249176025,
               1.4765453338623047
             ]
           ],
@@ -25652,7 +25652,7 @@
             [
               1.4523591995239258,
               1.523888111114502,
-              1.4870965480804443,
+              1.4870970249176025,
               1.4765453338623047
             ],
             [
@@ -25733,14 +25733,14 @@
             "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
             "MarkupSafe": "3.0.3",
             "idna": "3.22",
-            "hypothesis": "6.177.2",
             "safetensors": "0.8.0",
             "filelock": "4.6.1",
-            "Pygments": "2.21.0",
             "numpy": "2.5.5",
             "httpcore2": "2.18.1",
+            "Pygments": "2.21.1",
             "fsspec": "2026.9.0",
             "typing_extensions": "4.16.0",
+            "hypothesis": "6.177.3",
             "hf-xet": "1.8.2",
             "anyio": "4.16.0",
             "packaging": "26.4",
@@ -25816,6 +25816,11 @@
           "lane": "release",
           "seed": 2855986767,
           "date": "2026-12-22"
+        },
+        {
+          "lane": "release",
+          "seed": 1366635837,
+          "date": "2026-12-23"
         }
       ]
     }
